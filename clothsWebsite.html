@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .header {
+            display: flex;
+            padding: 15px;
+            gap: 60%;
+            margin-left: 0px;
+            background-color: #E3E6F3;
+            max-width: 100%;
+            box-shadow: 1px 0 10px rgb(226, 223, 223);
+        }
+
+        .head1 a {
+            font-size: 29px;
+            font-family: 'pacifico', cursive;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        .head2 a {
+            text-decoration: none;
+            font-size: 15px;
+            margin-left: 20px;
+            font-weight: 500;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .head2 a:hover {
+            color: #2046f0;
+            text-decoration: underline;
+        }
+
+        .hero {
+            background-color: #f2f3f9;
+            display: flex;
+            height: 87vh;
+            justify-content: space-between;
+            padding: 0 80px;
+            margin-top: 4px;
+            justify-content: center;
+        }
+
+        .hero1 {
+            margin-top: 15%;
+            margin-right: 10%;
+        }
+
+        .hero1 button {
+            background-color: rgb(254, 207, 150);
+            font-size: 17px;
+            border: none;
+            width: 109px;
+            height: 40px;
+            border-top-left-radius: 18px;
+            border-bottom-left-radius: 19px;
+            color: green;
+        }
+
+        .hero2 img {
+            width: 400px;
+            margin-top: 40px;
+            height: 470px;
+            margin-left: 10%;
+        }
+
+        .afhero {
+            background-color: rgb(254, 252, 250);
+            height: 139vh;
+        }
+
+        .afhero1 {
+            padding: 2px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .afhero1 h2 {
+            font-size: 37px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .afhero1 p {
+            color: #828284;
+            font-size: 16px;
+        }
+
+        .afhero2 {
+            display: flex;
+            gap: 33px;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .card {
+            width: 200px;
+            height: 309px;
+            border: 1px solid rgb(239, 238, 238);
+            border-radius: 16px;
+            cursor: pointer;
+            box-shadow: 0 0 5px rgb(179, 177, 177);
+            background-color: rgb(254, 254, 248);
+        }
+
+        .card0 {
+            width: 170px;
+            height: 140px;
+            border: 1px solid;
+            border-radius: 17px;
+            margin-top: 10px;
+            align-items: center;
+            justify-content: center;
+            margin-left: 14px;
+            background-color: rgb(242, 244, 246);
+        }
+
+        .card button {
+            margin-left: 10px;
+            font-size: 15px;
+            padding: 2px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            border: none;
+            background-color: rgb(4, 234, 4);
+            color: rgb(39, 2, 250);
+        }
+
+        .card button:hover {
+            background-color: rgb(39, 2, 250);
+            color: white;
+        }
+
+        .foot {
+            display: flex;
+            gap: 16%;
+            background-color: midnightblue;
+            max-width: 100%;
+            color: aliceblue;
+            margin-top: 110px;
+        }
+
+        .foot1 {
+            margin-left: 10%;
+        }
+
+        .foot1 h3 {
+            font-weight: 700;
+            font-size: 24px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .foot2 h5 {
+            font-weight: 700;
+            font-size: 24px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .foot3 h5 {
+            font-weight: 700;
+            font-size: 24px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        #bbt:hover {
+            background-color: rgb(244, 239, 122);
+            color: rgb(26, 25, 25);
+            border: 1px solid red;
+        }
+
+        #hero3 {
+            width: 200px;
+            height: 230px;
+            display: none;
+            border-radius: 3px;
+            background-color: midnightblue;
+        }
+
+        #hero3 input {
+            padding: 5px;
+            margin-top: 8px;
+            margin-left: 13px;
+            border-radius: 4px;
+        }
+
+        #bt {
+            margin-top: 10px;
+            padding: 5px;
+            background-color: yellow;
+            width: 80px;
+            font-size: 15px;
+            border-radius: 8px;
+            margin-left: 100px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cloths website</title>
+</head>
+
+<body>
+    <div class="header">
+        <div class="head1">
+            <a href="clothsWebsite.html">BIkart</a>
+        </div>
+        <div class="head2">
+            <a href="clothsWebsite.html">Home</a>
+            <a href="clothsWebsiteShop.html">Shop</a>
+            <a href="blog.html">Blog</a>
+            <a href="">About</a>
+            <a href="" id="aa">SignUp</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <div class="hero1">
+            <p style="font-weight: 700;">Trade-in offer</p>
+            <h2 style="font-size: 35px; color: black;">Super Value deals<br><span
+                    style="color: green; font-size: 40px;">On all products</span></h2>
+            <p style="color: rgb(173, 170, 170);">Save more with coupons & up to 70% off !</p>
+            <button id="bbt" onclick="ff()">Shop Now</button>
+        </div>
+        <div class="hero2">
+            <img alt="fashionimage" id="heroImage">
+        </div>
+
+        <div id="hero3">
+            <input type="text" id="name" placeholder="Enter name" required>
+            <input type="email" id="email" placeholder="Enter email id" required>
+            <input type="text" id="mob" placeholder="Enter mobile number" required>
+            <input type="text" id="add" placeholder="Enter address of delivery" required>
+            <input type="text" id="pin" placeholder="Enter pin code of address" required>
+
+            <button id="bt">Ok</button>
+        </div>
+    </div>
+
+    <div class="afhero">
+        <div class="afhero1">
+            <h2>Featured Products</h2>
+            <p>Summer Collection New Modern Design</p>
+        </div>
+
+        <div class="afhero2">
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt1.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$77</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt2.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$120</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt3.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$67</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt4.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$47</span></p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="afhero2">
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt5.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$77</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt6.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$120</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt7.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$67</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/tshirt2.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest T
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$47</span></p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="baner1">
+        <img src="clothsimage/baner1.jpg" alt="" style="width: 80%; height: 90px; margin-top: 90px; margin-left: 9%;">
+    </div>
+
+    <div class="afhero">
+        <div class="afhero1">
+            <h2>Republic Day 30% of Products</h2>
+            <p>Republic days Collection New Modern Design</p>
+        </div>
+
+        <div class="afhero2">
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re1.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Stylest
+                        Gamcha<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$77</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re2.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Womens
+                        Gamcha<br></span><span style="font-size: 10px;">⭐⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$120</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re3.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Tringa
+                        Gamcha<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$67</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re4.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Tirnga
+                        Shirt<br></span><span style="font-size: 10px;">⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$47</span></p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <div class="afhero2">
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re5.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Republic days
+                        dress<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$77</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re6.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">WoMens
+                        dress<br></span><span style="font-size: 10px;">⭐⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$120</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re7.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;">Mens Womens
+                        set<br></span><span style="font-size: 10px;">⭐⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$67</span></p>
+                <button>Buy Now</button>
+            </div>
+            <div class="card">
+                <div class="card0">
+                    <img src="clothsimage/re2.png" alt=""
+                        style="width: 100px; height: 120px; margin-left: 25px; margin-top: 10px;">
+                </div>
+                <p style="margin-left: 12px;">BIkart<br><span style="font-weight: 600; font-size: 17px;"> Republic days
+                        dress<br></span><span style="font-size: 10px;">⭐⭐</span><br><br><span
+                        style="font-size: 20px; font-weight: 600;">$47</span></p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="foot">
+        <div class="foot1">
+            <h3>BIkart</h3>
+            <p>Contact</p>
+            <p>Address: 824143 Arai Aurangabad Bihar</p>
+            <p style="cursor: pointer;">Phone: +91 8092609317<br>+91 7909034532</p>
+        </div>
+        <div class="foot2">
+            <h5>About</h5>
+            <p style="cursor: pointer;">About Us<br>Delivery Information<br>Privacy Policy<br>Terms &
+                Conditions<br>Contact Us</p>
+        </div>
+        <div class="foot3">
+            <h5>Help</h5>
+            <p>For help this platform scan and give donate</p>
+            <img src="clothsimage/scanner.jpg" alt="" style="width: 100px; height: 100px; cursor: pointer;">
+        </div>
+    </div>
+
+    <script>
+        function ff() {
+            window.location.href = "clothsWebsiteShop.html";
+        }
+        const images = [
+            "clothsimage/fontimage.png",
+            "clothsimage/fontimage2.png",
+            "clothsimage/fontimage3.png",
+            "clothsimage/fontimage4.png"
+        ];
+
+        const index = Math.floor(Math.random() * images.length);
+        document.getElementById("heroImage").src = images[index];
+
+
+        // function bbb(){
+        //      const xx = document.getElementById("aa");
+        //     const show = document.getElementById("hero3");
+        //     xx.addEventListener("click",()=>{
+        //        show.style.display = "block";
+        //     });
+
+        // }
+
+        const ss = document.getElementById("aa");
+        const box = document.getElementById("hero3");
+        const hh = document.getElementById("bt");
+
+        ss.addEventListener("click", (e) => {
+            e.preventDefault();
+            box.style.display = "block";
+        });
+
+        hh.addEventListener("click", (e) => {
+            e.preventDefault();
+            box.style.display = "none";
+        })
+
+        hh.addEventListener("click", () => {
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const mob = document.getElementById("mob").value;
+            const add = document.getElementById("add").value;
+            const pin = document.getElementById("pin").value;
+
+            const userData = {
+                name: name,
+                email: email,
+                mobile: mob,
+                address: add,
+                pincode: pin
+            };
+
+            localStorage.setItem("userDetails", JSON.stringify(userData));
+            alert("Data saved successfully ✅");
+
+            document.getElementById("hero3").style.display = "none";
+        });
+    </script>
+</body>
+
+</html>
